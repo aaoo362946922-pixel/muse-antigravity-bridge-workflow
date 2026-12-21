@@ -1,0 +1,6 @@
+token.txt
+port
+inbox/
+outbox/
+*.log
+.env
