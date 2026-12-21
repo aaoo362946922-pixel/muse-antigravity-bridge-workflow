@@ -1,4 +1,4 @@
-# antigravity-bridge-workflow
+# muse-antigravity-bridge-workflow
 
 云端 Agent 经 Tailscale 桥操控桌面 Antigravity App，再经 Google Drive 同步盘与网页端模型双审闭环。2026-12-21 全链路实测装通。
 
